@@ -1,4 +1,4 @@
-PROBLEM STATMENT: Find any relevant data that could show trends, user activity, and categories from FitBase data collected from users.  
+PROBLEM STATEMENT: Find any relevant data that could show trends, user activity, and categories from FitBase data collected from users.  
 
 
 
